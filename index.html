@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jitendra Kumar Yadav - Senior Full Stack Developer CV</title>
+    <style>
+        :root {
+            --primary-dark: #1a2a3a;
+            --accent-blue: #0077b6;
+            --text-main: #333;
+            --text-light: #666;
+            --sidebar-bg: #f8f9fa;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background: #e9ecef; color: var(--text-main); padding: 40px 0; }
+        
+        .page { background: white; width: 210mm; min-height: 297mm; margin: auto; display: flex; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+
+        /* Left Column (Sidebar) */
+        .sidebar { width: 32%; background: var(--sidebar-bg); padding: 40px 25px; border-right: 1px solid #ddd; }
+        .name-header { margin-bottom: 30px; }
+        .name-header h1 { font-size: 24px; color: var(--primary-dark); line-height: 1.1; margin-bottom: 10px; text-transform: uppercase; }
+        .name-header p { font-size: 14px; color: var(--accent-blue); font-weight: bold; letter-spacing: 1px; }
+
+        .side-section { margin-bottom: 30px; }
+        .side-title { font-size: 14px; font-weight: bold; text-transform: uppercase; border-bottom: 2px solid var(--accent-blue); margin-bottom: 15px; padding-bottom: 5px; color: var(--primary-dark); }
+        
+        .contact-link { display: block; font-size: 12px; color: var(--text-main); text-decoration: none; margin-bottom: 8px; }
+        .skill-group { margin-bottom: 15px; }
+        .skill-group label { font-size: 12px; font-weight: bold; color: var(--text-light); display: block; margin-bottom: 5px; }
+        .skill-tag { display: inline-block; background: #fff; border: 1px solid #ccc; padding: 3px 8px; border-radius: 3px; font-size: 11px; margin: 2px; }
+
+        /* Right Column (Main) */
+        .main { width: 68%; padding: 40px; }
+        .main-section { margin-bottom: 25px; }
+        .main-title { font-size: 18px; color: var(--primary-dark); border-left: 5px solid var(--accent-blue); padding-left: 15px; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .summary-text { font-size: 14px; line-height: 1.6; color: var(--text-main); font-style: italic; background: #fdfdfd; padding: 15px; border-radius: 5px; border: 1px solid #eee; }
+
+        .experience-item { margin-bottom: 20px; position: relative; }
+        .exp-header { display: flex; justify-content: space-between; align-items: baseline; }
+        .exp-role { font-size: 15px; font-weight: bold; color: var(--primary-dark); }
+        .exp-date { font-size: 12px; color: var(--accent-blue); font-weight: bold; }
+        .exp-company { font-size: 13px; color: var(--text-light); margin-bottom: 8px; font-weight: 600; }
+        
+        ul { padding-left: 18px; }
+        li { font-size: 13px; margin-bottom: 5px; color: var(--text-main); }
+
+        .project-grid { display: grid; grid-template-columns: 1fr; gap: 15px; }
+        .project-box { border: 1px solid #eee; padding: 12px; border-radius: 4px; }
+        .project-box strong { font-size: 14px; color: var(--accent-blue); }
+        .project-box p { font-size: 12px; margin-top: 5px; }
+
+        @media print {
+            body { padding: 0; background: none; }
+            .page { width: 100%; box-shadow: none; border: none; }
+            @page { margin: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+    <div class="sidebar">
+        <div class="name-header">
+            <h1>Jitendra Kumar Yadav</h1>
+            <p>Full Stack Web Developer</p>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">Contact Info</div>
+            <a class="contact-link">📍 Kathmandu, Nepal</a>
+            <a class="contact-link" href="tel:+9779819733876">📞 +977 9819733876</a>
+            <a class="contact-link" href="mailto:jitendrakumaryadav0906@gmail.com">📧 jitendrakumaryadav0906@gmail.com</a>
+            <a class="contact-link" href="#">🔗 LinkedIn Profile</a>
+            <a class="contact-link" href="http://www.gamghar.com">🌐 www.gamghar.com</a>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">Key Expertise</div>
+            <div class="skill-group">
+                <label>Languages</label>
+                <span class="skill-tag">Java</span> <span class="skill-tag">PHP</span> <span class="skill-tag">JavaScript</span> <span class="skill-tag">Python</span>
+            </div>
+            <div class="skill-group">
+                <label>Frontend</label>
+                <span class="skill-tag">React.js</span> <span class="skill-tag">Next.js</span> <span class="skill-tag">Bootstrap</span> <span class="skill-tag">Tailwind</span>
+            </div>
+            <div class="skill-group">
+                <label>Backend/Data</label>
+                <span class="skill-tag">Node.js</span> <span class="skill-tag">WordPress</span> <span class="skill-tag">MySQL</span> <span class="skill-tag">Git</span>
+            </div>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">Languages</div>
+            <p style="font-size: 12px;">English (Proficient)</p>
+            <p style="font-size: 12px;">Hindi & Nepali (Native)</p>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="main-section">
+            <div class="main-title">Professional Summary</div>
+            <p class="summary-text">
+                Strategic and results-oriented Full Stack Developer with a strong foundation in B.Sc. IT. Expert at architecting scalable web solutions and leading digital growth strategies. Ambitious professional with a unique blend of technical mastery in PHP/Java and a proven ability to manage massive digital communities (140K+ followers). Seeking to leverage full-stack capabilities to drive innovation in a senior engineering role.
+            </p>
+        </div>
+
+        <div class="main-section">
+            <div class="main-title">Experience</div>
+            
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-role">Full Stack Developer (Intern)</span>
+                    <span class="exp-date">6 Months</span>
+                </div>
+                <div class="exp-company">AarkSoft WebTech</div>
+                <ul>
+                    <li>Architected end-to-end web applications utilizing PHP and Java frameworks.</li>
+                    <li>Streamlined the SDLC by implementing robust testing and requirement analysis protocols.</li>
+                    <li>Integrated real-time database solutions, improving data retrieval speeds for client systems.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-role">Web Developer</span>
+                    <span class="exp-date">2021 - Present</span>
+                </div>
+                <div class="exp-company">Gamghar.com</div>
+                <ul>
+                    <li>Developed high-performance custom WordPress themes and PHP modules.</li>
+                    <li>Optimized UI/UX components resulting in a significant increase in user retention.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-role">Digital Head / Manager</span>
+                    <span class="exp-date">2019 - Present</span>
+                </div>
+                <div class="exp-company">Apan Mon / Social Media</div>
+                <ul>
+                    <li>Directing digital strategy for a community of **140,000+ followers**.</li>
+                    <li>Engineered a 60% increase in organic reach through advanced data analytics.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="main-section">
+            <div class="main-title">Key Technical Projects</div>
+            <div class="project-grid">
+                <div class="project-box">
+                    <strong>The Muslim Nikah (Full Stack)</strong>
+                    <p>Designed a secure matchmaking platform with complex user registration and real-time database synchronization using PHP and Java.</p>
+                </div>
+                <div class="project-box">
+                    <strong>Khao Khao – Smart Ordering System</strong>
+                    <p>Developed a full-cycle food ordering platform with secure authentication, payment workflows, and MySQL backend.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-section">
+            <div class="main-title">Education</div>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <span class="exp-role">B.Sc. in Information Technology</span>
+                    <span class="exp-date">2024</span>
+                </div>
+                <div class="exp-company">Parul University, Gujarat, India | SGPA: 7.01</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
